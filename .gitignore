@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# SQL Server
+*.mdf
+*.ldf
+*.bak
+
+# Power BI temporary files
+*.pbix.tmp
+*.pbit.tmp
