@@ -1,0 +1,7 @@
+check,count
+missing_values,0
+duplicate_station_ids,0
+negative_rows,0
+invalid_capacity_rows,0
+invalid_location_rows,0
+capacity_mismatch_rows,686
